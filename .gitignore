@@ -1,0 +1,62 @@
+# 系统与编辑器临时文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# 常见系统缓存
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.vs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 环境变量与凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# 日志与本地输出
+*.log
+logs/
+output/
+
+# 系统级配置残留
+.claude/settings.local.json
