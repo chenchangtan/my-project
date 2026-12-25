@@ -1,6 +1,8 @@
+---
+name: doc-summary
+description: Summarize local documents into a concise overview, prioritized key points, key data, and follow-up questions.
+---
 <!-- Production metadata omitted from this public example. -->
-
-
 
 # 文档摘要生成（doc-summary）
 
