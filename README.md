@@ -110,5 +110,4 @@ git push -u origin main
 
 ## 许可证
 
-MIT
-*（内容由AI生成，仅供参考）*
+本项目采用 [MIT License](LICENSE)。
